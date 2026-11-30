@@ -1,16 +1,17 @@
-## Hi there 👋
+# Владислав Клюкин
 
-<!--
-**VladKlukin/VladKlukin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Учусь в ПГНИУ и разрабатываю веб-сервисы на Python и FastAPI. Ищу стажировку или junior-позицию в Python-бэкенде.
 
-Here are some ideas to get you started:
+## Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [RoomBook](https://github.com/VladKlukin/bookroom)
+
+Сервис бронирования переговорных. Разработал REST API с JWT-аутентификацией и добавил ограничение PostgreSQL, которое запрещает пересекающиеся брони одной комнаты. Настроил запуск через Docker Compose с автоматическим применением миграций Alembic.
+
+### [Water Delivery](https://github.com/VladKlukin/water_delivery)
+
+Сервис заказа доставки воды. Разработал REST API для создания, просмотра и отмены заказов, добавил проверку интервалов доставки. Проверил основные сценарии через pytest: все 6 тестов прошли. Настроил локальный запуск API и PostgreSQL через Docker Compose.
+
+## Стек
+
+Python, FastAPI, SQL, PostgreSQL, SQLAlchemy, Alembic, Docker Compose, pytest, Git.
